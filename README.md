@@ -1,57 +1,90 @@
-
+<!DOCTYPE html>
 <html>
     <head>
         <meta charset="utf-8">
-        <title>A New Projecto</title>
+        <title>AUDIO TECHNICA - SOUND BURGER PARTY!</title>
         <style>
-            body {
-                background-color:rgb(68, 163, 160);
-            }
             h1 {
-                color:rgb(255, 255, 255);
-                font-family:garamond;
+                font-family:"Times NR Condensed";
             }
             
-            h2 {
-                color:white;
+            #boundsurger {
+                position:absolute;
+                top:27px;
+                left:232px;
             }
             
-            p {
-                background-color:white;
+            #boundsurger2 {
+                position:absolute;
+                top:83px;
+                left:323px;
             }
             
+            #boundsurger3 {
+                position:absolute;
+                top:339px;
+                left:127px;
+            }
+            #tona {
+                position:absolute;
+                top:0px;
+                left:509px;
+            }
+            
+            #segarally {
+                position:absolute;
+                top:87px;
+                left:8px;
+            }
+            
+            #boom {
+                position:absolute;
+                top:148px;
+                left:8px;
+            }
+            
+            body {
+                background-color:rgb(102, 186, 180);
+            }
+            
+            #hijole {
+                position:absolute;
+                top:282px;
+                left:8px;
+            }
+            
+            #hijole2 {
+                position:absolute;
+                top:320px;
+                left:280px;
+            }
+            
+            #pepsi {
+               position:absolute;
+                top:368px;
+                left:7px; 
+                background-color:rgb(23, 150, 176);
+                width:576px;
+            }
         </style>
-        
     </head>
-    
     <body>
-    
-    <h1>Gearland Inc.</h1>
-    
-    <h2>Where we Gear any Land you may Inc!</h2>
-    
-    <p> Hey, Hey! Tur-tu-tur-tur! Dayt-t-t-t-t-tonaaaaa! <br>
-    Its the <em>me!</em> <br>
-    <strong>Gamegear!</strong>
-    
-    <img src="data:image/jpeg;base64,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"> <br>
-    <br>
-    You might be wondering, <br>
-    <strong>"What the hell is this sexy beast doing in some run-down, Windows 98-esque HTML website with hardly any CSS?!"</strong> <br>
-    <br>
-    ...<br>
-    <br>
-    Good question.<br>
-    <img src="https://media.licdn.com/dms/image/v2/C5612AQGWdX1MC4iqeg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1582433635076?e=2147483647&v=beta&t=i5xlTioKL6De4fPlYBITSw8t6DvtT4pzCnUSSZAsRWc" width=400> <br>
-    Sadly i will not be answering it. <br>
-    So anyway.
         
+        <h1><em>Your Invited to the </em></h1>
+        <img id="boundsurger" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Sound_Burger_wordmark.png" width="271px">
+        <h1 id="tona"><em>Party!</em></h1>
+        <h2>Bring your gosh diddly-anged </h2>
+        <img id="boundsurger2" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Sound_Burger_wordmark.png" width="234px">
+        <h2 id="segarally">And lets Bound-Surger it up! </h2>
         
+        <img id="boom" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Sound_Buger.jpg/250px-Sound_Buger.jpg" width="211px">
         
+        <p id="hijole"> <strong>Le Details:</strong> <br> Audio Technica Main Offices of Japan @ 8:30 AM (JST) <br> Please bring your </p>
+        <img id="boundsurger3" src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Sound_Burger_wordmark.png" width="150px">
         
-    </p>
-
-
-
+        <p id="hijole2">, If you dont have one </p>
+        <p id="hijole"> <br> <br> <br> you will be asked to leave. In short: <strong>SOUND BURGER OWNERS ONLY!!</strong></p>
+      <h4 id="pepsi">Copyright 20XX, Audio Techninot of Japarsh</h4>  
+        
     </body>
 </html>
